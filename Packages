@@ -3,7 +3,7 @@ Version: 1.0
 Architecture: all
 Maintainer: caishenjiaoben <caishenjiaoben@users.noreply.github.com>
 Installed-Size: 1
-Section: System
+Section: 依赖组件
 Priority: optional
 Description: Keep HookKit at 2.2.5-1 for Shadow 3.7.6
  This package drops an APT preferences file that pins
@@ -14,6 +14,72 @@ Size: 804
 MD5sum: e9143f43fd202e62a96b6cb64228e7e0
 SHA256: 1fa1a6bb55a0ffb31eea6053868c9c979e76747bb9e9603277e9fe238581b146
 
+Package: com.cannathea.afc2d-arm64
+Name: Apple File Conduit "2" (iOS 11+, arm64)
+Description: Allow full file-system access over USB for all arm64 devices, especially useful for those on iOS 11 and above. Please install ldid as it is required for use. (except for the XinaA15 jailbreak)
+Section: 实用工具
+Pre-Depends: dpkg (>= 1.14.25-8)
+Depends: cy+cpu.arm64, mobilesubstrate, firmware (>= 11.0)
+Conflicts: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Replaces: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Provides: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Author: saurik, Cannathea <csupport@cannathea.com>
+Homepage: https://cannathea.com/
+Depiction: https://cydia.akemi.ai/?page/com.cannathea.afc2d-arm64
+Maintainer: Cannathea <csupport@cannathea.com>
+Tag: purpose::daemon, role::enduser
+Architecture: iphoneos-arm
+Version: 1.2.0
+Installed-Size: 140
+Filename: com.cannathea.afc2d-arm64_1.2.0_iphoneos-arm.deb
+Size: 15278
+MD5sum: 857bc52288f42c74f23e1a4efe13a8ed
+SHA256: cfbe4b9ae1a0aa990384a3b95732640775920ef8ab6df6dac99f0e8e60216fb3
+
+Package: com.cannathea.afc2d-arm64
+Name: Apple File Conduit "2" (iOS 11+, arm64)
+Description: Allow full file-system access over USB for all arm64 devices, especially useful for those on iOS 11 and above. Please install ldid as it is required for use. (except for the XinaA15 jailbreak)
+Section: 实用工具
+Pre-Depends: dpkg (>= 1.14.25-8)
+Depends: cy+cpu.arm64, mobilesubstrate, firmware (>= 11.0)
+Conflicts: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Replaces: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Provides: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Author: saurik, Cannathea <csupport@cannathea.com>
+Homepage: https://cannathea.com/
+Depiction: https://cydia.akemi.ai/?page/com.cannathea.afc2d-arm64
+Maintainer: Cannathea <csupport@cannathea.com>
+Tag: purpose::daemon, role::enduser
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Installed-Size: 172
+Filename: com.cannathea.afc2d-arm64_1.2.0_iphoneos-arm64.deb
+Size: 15180
+MD5sum: 0973f7e310c8f8233ec309e9d274e388
+SHA256: c86df80312de9c06ebd21cf5dd72db3ca4b388edcfbc06d6a05e32b166b84a07
+
+Package: com.cannathea.afc2d-arm64e
+Name: Apple File Conduit "2" (RootHide)
+Description: Allow full file-system access over USB for all arm64 devices, especially useful for those on RootHide. by Shadow-
+Section: 实用工具
+Pre-Depends: dpkg (>= 1.14.25-8)
+Depends: cy+cpu.arm64, mobilesubstrate, firmware (>= 11.0), ldid | firmware (>= 15.0)
+Conflicts: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Replaces: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Provides: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Author: saurik, Cannathea, i_82, Shadow-
+Homepage: https://cannathea.com/
+Depiction: https://cydia.akemi.ai/?page/com.cannathea.afc2d-arm64
+Maintainer: Cannathea <csupport@cannathea.com>
+Tag: purpose::daemon, role::enduser
+Architecture: iphoneos-arm64e
+Version: 1.1.7-21
+Installed-Size: 212
+Filename: com.cannathea.afc2d-arm64e_1.1.7-21_iphoneos-arm64e.deb
+Size: 12778
+MD5sum: 4e462efe49097a6fe5f7a0699cc201d4
+SHA256: a7ff4383a5cd8356144fbb136b5ca41006de34a90e59abad85621b592fd6cf32
+
 Package: com.opa334.altlist
 Name: AltList
 Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp
@@ -21,7 +87,7 @@ Depends: firmware (>=7.0)
 Description: A modern AppList alternative
 Maintainer: opa334
 Author: opa334
-Section: System
+Section: 依赖组件
 Tag: role::developer
 Architecture: iphoneos-arm
 Version: 1.0.11
@@ -37,7 +103,7 @@ Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyD
 Description: Securely extend the sandbox of system processes and user applications
 Maintainer: opa334
 Author: opa334
-Section: System
+Section: 依赖组件
 Tag: role::developer
 Architecture: iphoneos-arm
 Version: 1.1.6-4
@@ -46,6 +112,56 @@ Filename: com.opa334.libsandy_1.1.6-4_iphoneos-arm.deb
 Size: 28214
 MD5sum: 836fea66e87b9b074a655ad7c3ac3dc3
 SHA256: e7061b6a8be4d3252c298d0ef72ceee491035897f77193cdda61d7cd0894ae6c
+
+Package: com.tigisoftware.filza64bit
+Name: Filza File Manager 64-bit
+Recommends: zip, unzip, gzip, p7zip, unrar, xz-utils
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 11+. This version only supports 64-bit devices
+Maintainer: TIGI Software
+Author: TIGI Software
+Section: 实用工具
+Architecture: iphoneos-arm
+Version: 4.0.1-4
+Installed-Size: 23200
+Filename: com.tigisoftware.filza64bit_4.0.1-4_iphoneos-arm.deb
+Size: 8701068
+MD5sum: f7d33ec0b35a3398401d5755165a4298
+SHA256: 1a20cd1ca85ac0f5d7069d548438b4efa82ecce5d7bd640b3a7f07af1f5faca0
+
+Package: com.tigisoftware.filza64bit
+Name: Filza File Manager 64-bit
+Depends: firmware (>= 15.0)
+Recommends: zip, tar
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
+Maintainer: TIGI Software
+Author: TIGI Software
+Section: 实用工具
+Architecture: iphoneos-arm64e
+Version: 5.0.1-6
+Installed-Size: 32472
+Filename: com.tigisoftware.filza64bit_5.0.1-6_iphoneos-arm64e.deb
+Size: 12411158
+MD5sum: b58a9c584b40fcec8c0c883b11b6a135
+SHA256: 63ec3ff8f23f30c8b8bd5af7628b78affc75b8f905872c096f6fb339aa7dce2f
+
+Package: com.tigisoftware.filza64bit
+Name: Filza File Manager 64-bit
+Depends: firmware (>= 15.0)
+Recommends: zip, tar
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
+Maintainer: TIGI Software
+Author: TIGI Software
+Section: 实用工具
+Architecture: iphoneos-arm64
+Version: 5.0.1-6
+Installed-Size: 32472
+Filename: com.tigisoftware.filza64bit_5.0.1-6_iphoneos-arm64.deb
+Size: 12410776
+MD5sum: 43f3eb9332563a546c530cc5a272d413
+SHA256: 43e2a260447936eb02afee2bc0494f3ce2fa1da961bc3fd2bf73022c19aeb3c8
 
 Package: me.jjolano.fmwk.hookkit
 Name: HookKit Framework
@@ -56,7 +172,7 @@ Provides: me.jjolano.hkmodule.dobby, me.jjolano.hkmodule.ellekit, me.jjolano.hkm
 Description: An iOS developer framework for unified hooking methods.
 Maintainer: jjolano
 Author: jjolano
-Section: Development
+Section: 依赖组件
 Tag: role::developer
 Architecture: iphoneos-arm
 Version: 2.2.5-1
@@ -72,7 +188,7 @@ Depends: firmware (>= 8.0)
 Description: An iOS developer framework for rootless tweak development.
 Maintainer: jjolano
 Author: jjolano
-Section: Development
+Section: 依赖组件
 Tag: role::developer
 Architecture: iphoneos-arm
 Version: 1.0.1
@@ -94,7 +210,7 @@ Conflicts: me.jjolano.shadow.beta, me.jjolano.shadow.legacy
 Description: A modern jailbreak detection bypass.
 Maintainer: jjolano
 Author: jjolano
-Section: System
+Section: 越狱绕过
 Architecture: iphoneos-arm
 Version: 3.7.6-1
 Installed-Size: 1428
@@ -102,3 +218,48 @@ Filename: me.jjolano.shadow_3.7.6-1_iphoneos-arm.deb
 Size: 164908
 MD5sum: 9f73e5835c496b196bfde01b7bc834bb
 SHA256: 6cca27f1e46dc9a46e6d6c619b1d95bb7d0ac459af2cc4512876ff114a2ff054
+
+Package: razermax.Renet.rootfull
+Version: 1.2
+Section: 实用工具
+Depends: firmware (>= 10.0), mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm
+Installed-Size: 8111
+Name: 连个锤子-越狱联网修复「有根」
+Author: RazerMax
+Icon: file:///Applications/Renet.app/AppIcon20x20@3x.png
+Tag: purpose::extension
+Filename: razermax.Renet.rootfull_1.2_iphoneos-arm.deb
+Size: 2259974
+MD5sum: 3435bedddeade89269211389cffa59c1
+SHA256: 72ab1871fe602c85d1e7ae428f68ecf4741b65780af6ac5735280ecb66255c09
+
+Package: razermax.Renet.rootless
+Version: 1.2.2
+Priority: optional
+Section: 实用工具
+Depends: firmware (>= 5.1.1)
+Architecture: iphoneos-arm64
+Name: 连个锤子-越狱联网修复「无根」
+Author: RazerMax
+Filename: razermax.Renet.rootless_1.2.2_iphoneos-arm64.deb
+Size: 301736
+MD5sum: 86a55b9f8828946d051a0f665889d7e3
+SHA256: 16675612b8676618bfe6dda6dfd14e7e0bbaeea7f3f9a320ada4d37c48c570d1
+
+Package: razermax.renet-roothide
+Version: 1.2.2
+Section: 实用工具
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 10.0), mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Installed-Size: 805
+Name: 连个锤子-越狱联网修复「隐根」
+Author: RazerMax
+Icon: file:///var/jb/Applications/Renet.app/AppIcon20x20@3x.png
+Tag: purpose::extension
+Description: 修复越狱后Sileo等各种软件无法联网的问题
+Filename: razermax.renet-roothide_1.2.2_iphoneos-arm64e.deb
+Size: 226268
+MD5sum: 1481fd6b65103d2548eb211bb5a7440b
+SHA256: 97be6d42a1234c56f20ce0f24f5d3daaba64111f5b915a1e3a95594f0978d98a
