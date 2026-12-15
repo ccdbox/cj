@@ -2,8 +2,8 @@ Architectures: iphoneos-arm
 Codename: ios
 Components: main
 Date: Tue, 15 Dec 2026 08:51:59 GMT
-Description: personal Sileo repo for Shadow and its dependencies
-Label: shadow-repo
+Description: cj 插件源，包含 Shadow 和它的依赖（有根）
+Label: 财神插件源
 Origin: caishenjiaoben
 Suite: stable
 Version: 1.0
